@@ -1,0 +1,28 @@
+# Third-party STL library and jetbike: never publish
+/stl-library/
+/stl-library-final/
+/stl-library-repaired/
+# Blender scenes embed library meshes and exceed GitHub's file limit
+/scenes/
+# Exports: only the finished parts and a few sheets
+/exports/*
+!/exports/print-set/
+!/exports/arms-dragon/
+!/exports/preview/
+/exports/preview/*
+!/exports/preview/FINAL_rider_sheet.png
+!/exports/preview/FINAL_bike_sheet.png
+!/exports/preview/PARTS_1_legs_torso_head.png
+!/exports/preview/PARTS_2_arms_pads.png
+!/exports/preview/PARTS_3_skirts.png
+!/exports/preview/ARMS_dragon_sheet_a.png
+!/exports/preview/ARMS_dragon_sheet_b.png
+# Pose target images: local until the owner says they can be published
+/refs/pose_targets/
+# Product photo used only as a pose reference
+/refs/pose_guides/jade_lancer_riding_ref.png
+__pycache__/
+*.pyc
+*.blend1
+.DS_Store
+.claude/

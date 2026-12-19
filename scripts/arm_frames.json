@@ -1,0 +1,262 @@
+{
+ "stl-library-final/Golden Keshig Empty Arms/Golden Keshig Rider Mk3 Empty Arm 1.stl": {
+  "name": "Empty Arm 1",
+  "mirror": false,
+  "c0": [
+   -4.3045612524871295,
+   -1.9189949396243122,
+   -85.8411431117324
+  ],
+  "n": [
+   0.40802126722637755,
+   0.08669015413741674,
+   -0.9088473263791954
+  ],
+  "u": [
+   0.9124005843914701,
+   -0.07394690210290322,
+   0.4025630748981921
+  ],
+  "matched": 1
+ },
+ "stl-library-final/Golden Keshig Empty Arms/Golden Keshig Rider Mk3 Empty Arm 2.stl": {
+  "name": "Empty Arm 2",
+  "mirror": false,
+  "c0": [
+   22.505037267802216,
+   -4.865846193406156,
+   -85.80826485102473
+  ],
+  "n": [
+   0.49390339585834014,
+   -0.7773676646417171,
+   -0.3895625104255837
+  ],
+  "u": [
+   0.37984086921365373,
+   0.5959049392723761,
+   -0.7075437918784977
+  ],
+  "matched": 1
+ },
+ "stl-library-final/Golden Keshig Empty Arms/Golden Keshig Rider Mk3 Empty Arm 3.stl": {
+  "name": "Empty Arm 3",
+  "mirror": false,
+  "c0": [
+   55.18032468697754,
+   -0.3613574274696276,
+   -84.82688211465637
+  ],
+  "n": [
+   -0.9443376574303513,
+   -0.0011308776652174668,
+   -0.3289758499869892
+  ],
+  "u": [
+   0.19769950859074484,
+   -0.8012320135669124,
+   -0.5647496478427312
+  ],
+  "matched": 1
+ },
+ "stl-library-final/Golden Keshig Empty Arms/Golden Keshig Rider Mk3 Empty Arm 4.stl": {
+  "name": "Empty Arm 4",
+  "mirror": false,
+  "c0": [
+   88.42609308694432,
+   -0.5602788837780253,
+   -80.04147363042287
+  ],
+  "n": [
+   -0.35120168040783895,
+   -0.9335925215816719,
+   -0.0711504274441499
+  ],
+  "u": [
+   0.6918721461032613,
+   -0.30996795659317866,
+   0.6520987650133353
+  ],
+  "matched": 1
+ },
+ "stl-library-final/Golden Keshig Empty Arms/Golden Keshig Rider Mk3 Empty Arm 5.stl": {
+  "name": "Empty Arm 5",
+  "mirror": false,
+  "c0": [
+   119.19853090150261,
+   -3.7507687656916744,
+   -81.50852757205074
+  ],
+  "n": [
+   -0.08852712406876617,
+   -0.30831711544783147,
+   -0.9471554807031641
+  ],
+  "u": [
+   -0.5275047116290631,
+   0.8211103136129747,
+   -0.21798310046318248
+  ],
+  "matched": 1
+ },
+ "stl-library-final/Golden Keshig Empty Arms/Golden Keshig Rider Mk3 Empty Arm 6.stl": {
+  "name": "Empty Arm 6",
+  "mirror": false,
+  "c0": [
+   145.9408666919059,
+   2.66963042392909,
+   -79.64438329085536
+  ],
+  "n": [
+   0.7838241879738951,
+   -0.4602541058247883,
+   0.41687624112977273
+  ],
+  "u": [
+   -0.06486905515322566,
+   -0.7283309068857406,
+   -0.6821481479550628
+  ],
+  "matched": 1
+ },
+ "stl-library-final/Golden Keshig Rider Bodies/Control Arms For Pose 1 Golden Keshig/Golden Keshig Rider Mk3 Pose 1 Arm Left.stl": {
+  "name": "Pose 1 Arm Left",
+  "mirror": false,
+  "c0": [
+   -72.9698257446289,
+   9.256061153411865,
+   155.62113037109376
+  ],
+  "n": [
+   0.19229212132880721,
+   0.24036515166100875,
+   0.951445391991494
+  ],
+  "u": [
+   0.9813377298743116,
+   -0.047099304856377755,
+   -0.18643474838982857
+  ],
+  "matched": 17895
+ },
+ "stl-library-final/Golden Keshig Rider Bodies/Control Arms For Pose 1 Golden Keshig/Golden Keshig Rider Mk3 Pose 1 Arm Right.stl": {
+  "name": "Pose 1 Arm Right",
+  "mirror": true,
+  "c0": [
+   -72.96983189412374,
+   -11.404072769297747,
+   155.62112563372506
+  ],
+  "n": [
+   0.19229329692103306,
+   -0.24036752358861815,
+   0.9514445551702497
+  ],
+  "u": [
+   0.9813374995174599,
+   0.04710030781513387,
+   -0.186435707536241
+  ],
+  "matched": 119
+ },
+ "stl-library-final/Golden Keshig Rider Bodies/Control Arms For Pose 2 Golden Keshig/Golden Keshig Rider Mk3 Pose 2 Arm Left.stl": {
+  "name": "Pose 2 Arm Left",
+  "mirror": false,
+  "c0": [
+   -104.35304193519012,
+   11.612597378240146,
+   156.84572779856825
+  ],
+  "n": [
+   -0.2571801107438916,
+   -0.13897877333341713,
+   0.9563175681751843
+  ],
+  "u": [
+   0.6890435337661843,
+   -0.7202200711220976,
+   0.08063533795979363
+  ],
+  "matched": 1
+ },
+ "stl-library-final/Golden Keshig Rider Bodies/Control Arms For Pose 2 Golden Keshig/Golden Keshig Rider Mk3 Pose 2 Arm Right.stl": {
+  "name": "Pose 2 Arm Right",
+  "mirror": false,
+  "c0": [
+   -99.22103702077479,
+   -6.102282524194212,
+   162.94368783686727
+  ],
+  "n": [
+   0.6376543933152439,
+   -0.7395692107423897,
+   0.21548609516079517
+  ],
+  "u": [
+   -0.7476104503019525,
+   -0.6615738010736576,
+   -0.058298544855462715
+  ],
+  "matched": 1
+ },
+ "stl-library-final/Golden Keshig Rider Bodies/Control Arms For Pose 3 Golden Keshig/Golden Keshig Rider Mk3 Pose 3 Arm Left.stl": {
+  "name": "Pose 3 Arm Left",
+  "mirror": false,
+  "c0": [
+   -132.48508366941158,
+   13.769785233682086,
+   155.53306643624626
+  ],
+  "n": [
+   -0.9698656185693624,
+   0.20476197583360187,
+   -0.13203490133213902
+  ],
+  "u": [
+   -0.24022567264659947,
+   -0.7132628270721597,
+   0.658443441548718
+  ],
+  "matched": 1
+ },
+ "stl-library-final/Golden Keshig Rider Bodies/Control Arms For Pose 3 Golden Keshig/Golden Keshig Rider Mk3 Pose 3 Arm Right.stl": {
+  "name": "Pose 3 Arm Right",
+  "mirror": false,
+  "c0": [
+   -127.75816996757246,
+   -11.029975529017975,
+   154.70012363514272
+  ],
+  "n": [
+   -0.6555689356533327,
+   0.6162032917618274,
+   -0.4364892596940324
+  ],
+  "u": [
+   0.38731195804567753,
+   -0.22182488500104705,
+   -0.8948648878736364
+  ],
+  "matched": 1
+ },
+ "stl-library-final/Golden Keshig Rider Bodies/Control Arms For Pose 4 Golden Keshig/Golden Keshig Rider Mk3 Pose 4 Arm Right.stl": {
+  "name": "Pose 4 Arm Right",
+  "mirror": false,
+  "c0": [
+   -163.490838272232,
+   5.811253600250865,
+   157.86183977973877
+  ],
+  "n": [
+   -0.2943460528516791,
+   -0.6282532051372756,
+   0.7201793605799715
+  ],
+  "u": [
+   -0.1493815499980645,
+   0.7745453221847439,
+   0.614625655502524
+  ],
+  "matched": 1
+ }
+}

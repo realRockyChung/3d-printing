@@ -1,0 +1,5 @@
+Image 1 is a grey clay render of a power-armour torso seen from the front. Keep its exact silhouette, proportions, camera angle, panels, rivets, neck socket and arm sockets unchanged.
+Change only two details, copying the design from the gold armour in images 2 and 3:
+1. Chest emblem: keep the two spread wings, but replace the crescent moon in the centre with a sculpted dragon's head facing straight at the viewer, like the winged dragon emblem on the breastplate in images 2 and 3.
+2. Belt buckle: on the recessed panel at the bottom centre of the torso (the waist), add a rectangular belt buckle with a sculpted dragon on it, like the gold buckle at the waist in image 2.
+Render the whole torso as one unpainted grey plastic miniature: single grey colour, no gold, no paint, no red. Front view, studio lighting, plain light-grey background. No head, no arms, no shoulder pads, no legs.

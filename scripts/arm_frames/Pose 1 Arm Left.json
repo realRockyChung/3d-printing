@@ -1,0 +1,29 @@
+{
+ "file": "stl-library-final/Golden Keshig Rider Bodies/Control Arms For Pose 1 Golden Keshig/Golden Keshig Rider Mk3 Pose 1 Arm Left.stl",
+ "name": "Pose 1 Arm Left",
+ "mirror": false,
+ "c0": [
+  -72.9698257446289,
+  9.256061153411865,
+  155.62113037109376
+ ],
+ "u": [
+  0.9813377298743117,
+  -0.04709930485637775,
+  -0.1864347483898286
+ ],
+ "v": [
+  0.0,
+  0.9695391943335897,
+  -0.24493621751585426
+ ],
+ "n": [
+  0.1922921213288072,
+  0.24036515166100897,
+  0.9514453919914938
+ ],
+ "fit_um": [
+  0,
+  0
+ ]
+}

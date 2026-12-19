@@ -1,0 +1,6 @@
+Image 1 is a grey clay render of a miniature helmet on a ball-joint neck plug, seen three-quarter from the front. Image 2 is the design reference: a white-armoured warrior with Chinese-style decoration; look only at his helmet.
+Redesign the helmet of image 1 as the helmet worn in image 2, as one complete standalone helmet. Keep image 1's overall size, proportions, camera angle and the ball-joint neck plug underneath.
+- The helmet must be complete all the way round: a full faceplate down to the chin with the ribbed breathing grille and tubes at the mouth, cheek guards on both sides, a rounded back of the skull and a neck guard at the rear. Nothing cut off, nothing hidden.
+- Details from image 2: a raised brow crest with a flame-lotus emblem, angular eye lenses under a heavy brow, diamond-quilted panels on the sides of the dome inside a raised riveted border, and a ribbed plume holder on top with a swept horsehair plume flowing backwards.
+- Left and right sides symmetrical. Crisp, hard-surface armour plates with sharp panel lines and round rivets.
+Render it as one unpainted grey plastic miniature: single grey colour, no paint. Helmet only: no shoulders, no collar, no body. Plain light-grey background, soft studio light, whole helmet and plume in frame.
